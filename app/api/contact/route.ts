@@ -25,7 +25,7 @@ export async function POST(req: Request) {
 
   try {
     await mg.messages.create(process.env.MAILGUN_DOMAIN ?? 'sandbox820df2fb6c894d45ac4a18fb8a560be1.mailgun.org', {
-      from: `Hola España Contact Form <postmaster@${process.env.MAILGUN_DOMAIN ?? 'sandbox820df2fb6c894d45ac4a18fb8a560be1.mailgun.org'}>`,
+      from: `WiseXpats Contact Form <postmaster@${process.env.MAILGUN_DOMAIN ?? 'sandbox820df2fb6c894d45ac4a18fb8a560be1.mailgun.org'}>`,
       to: [process.env.CONTACT_EMAIL ?? 'plake.dev@gmail.com'],
       subject: `New enquiry: ${serviceType} — ${name}`,
       text: `Name: ${name}\nEmail: ${email}\nService: ${serviceType}\n\nMessage:\n${message}`,

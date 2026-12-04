@@ -11,7 +11,7 @@ export default function Blogs() {
       <Container className="bg-sand relative z-1 py-8 md:pt-20 md:pb-24" as="div">
         <div className="mb-6 px-6 md:mb-16 md:pr-0 md:pl-16">
           <SectionHeading
-            lines={['Hola España', { first: 'Relocation', last: 'Blog' }]}
+            lines={['WiseXpats', { first: 'Relocation', last: 'Blog' }]}
             className="uppercase"
             textSize="text-section-sm"
             iconColor="text-terracotta-off"
