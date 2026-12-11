@@ -51,7 +51,7 @@ export default function Footer() {
 
         {/* Center */}
         <div className="-order-1 max-w-[340px] md:col-start-2 md:row-start-2 md:w-full md:max-w-none">
-          <Image alt="WiseXpats" src="/logo/logo.svg" width={370} height={92} className="h-auto w-full" />
+          <Image alt="WiseXpats" src="/logo/logo-wisexpats.svg" width={370} height={124} className="h-auto w-full" />
         </div>
 
         {/* Right */}
