@@ -16,7 +16,7 @@ export default function ProfileMain() {
           ))}
         </div>
         <div className="relative aspect-5/4 w-full overflow-hidden">
-          <Image src={copy.imageSrc} alt="About Hola España" fill className="object-cover" sizes="(max-width: 768px) 100vw, 50vw" />
+          <Image src={copy.imageSrc} alt="About WiseXpats" fill className="object-cover" sizes="(max-width: 768px) 100vw, 50vw" />
         </div>
       </div>
     </Container>

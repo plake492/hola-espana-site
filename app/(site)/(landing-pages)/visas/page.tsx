@@ -5,7 +5,7 @@ import { nlv, dnv } from '@/lib/siteCopy/visasCopy.json';
 import { TileBorder } from '@/components/Icons';
 
 export const metadata = {
-  title: 'Spanish Visa Options | Hola España',
+  title: 'Spanish Visa Options | WiseXpats',
   description: "Explore Spain's Non-Lucrative Visa and Digital Nomad Visa — find the right path for your move to Spain.",
 };
 

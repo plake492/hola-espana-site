@@ -51,7 +51,7 @@ export default function Footer() {
 
         {/* Center */}
         <div className="-order-1 max-w-[340px] md:col-start-2 md:row-start-2 md:w-full md:max-w-none">
-          <Image alt="Hola España" src="/logo/logo.svg" width={450} height={200} className="h-auto w-full invert-100" />
+          <Image alt="WiseXpats" src="/logo/logo-wisexpats.svg" width={370} height={124} className="h-auto w-full" />
         </div>
 
         {/* Right */}
@@ -62,7 +62,7 @@ export default function Footer() {
           <Link href="/cookie-policy" className="font-serif text-sm transition-opacity hover:opacity-80">
             Cookie policy
           </Link>
-          <p className="mt-2 font-serif text-sm opacity-80">© Hola España</p>
+          <p className="mt-2 font-serif text-sm opacity-80">© WiseXpats</p>
         </div>
       </div>
 

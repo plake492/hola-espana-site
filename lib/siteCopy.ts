@@ -132,9 +132,9 @@ export const ctaCopy = {
 export const aboutCopy = {
   heading: 'About Fatima',
   content: [
-    'Hola España is a relocation agency founded and led by Fatima Boukrim, a legally qualified professional with deep expertise in Spanish labour law, immigration, social security, and employment regulations.',
+    'WiseXpats is a relocation agency founded and led by Fatima Boukrim, a legally qualified professional with deep expertise in Spanish labour law, immigration, social security, and employment regulations.',
     'Trained at the Complutense University of Madrid in Law and Labour Relations and holding an MBA in Business Management, Fatima brings both legal insight and real-world business understanding to every client case.',
-    'Authorized to represent individuals and companies before Spanish administrative and labour authorities, Hola España combines local legal knowledge, practical experience, and multilingual support to make relocation, employment, and immigration to Spain clear, secure, and stress-free.',
+    'Authorized to represent individuals and companies before Spanish administrative and labour authorities, WiseXpats combines local legal knowledge, practical experience, and multilingual support to make relocation, employment, and immigration to Spain clear, secure, and stress-free.',
     'We provide reliable, client-focused solutions for those building a life or business in Spain.',
   ],
 };

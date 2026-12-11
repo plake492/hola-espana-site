@@ -174,7 +174,7 @@ const MobileNav = () => {
         {/* Top bar */}
         <div className="flex items-center justify-between px-6 py-5">
           <Link href="/" onClick={close}>
-            <Image alt="Hola España" src="/logo/logo.svg" width={120} height={50} className="h-auto w-28 invert-100" />
+            <Image alt="WiseXpats" src="/logo/logo-wisexpats.svg" width={370} height={124} className="h-auto w-28" />
           </Link>
           <button onClick={close} aria-label="Close navigation" className="opacity-70 transition-opacity hover:opacity-100">
             <CloseIcon />
@@ -246,9 +246,9 @@ const StaticHeader = () => {
   return (
     <header className={`h-[${HEADER_HEIGHT}px] bg-terracotta absolute top-0 left-0 z-50 w-full text-white md:fixed`}>
       <div className="max-w-8xl relative mx-auto flex w-full items-center justify-between px-4 py-2">
-        <div className="max-w-[325px] min-[1175px]:max-w-none">
+        <div className="max-w-[260px] min-[1175px]:max-w-none">
           <Link href="/">
-            <Image alt="site logo" src="/logo/logo.svg" width={200} height={100} className="h-auto w-full invert-100" />
+            <Image alt="WiseXpats" src="/logo/logo-wisexpats.svg" width={370} height={124} className="h-auto w-full" />
           </Link>
         </div>
 
@@ -305,9 +305,9 @@ const AnimatedHeader = () => {
   return (
     <animated.header style={springStyles} className={`h-[${HEADER_HEIGHT}px] absolute top-0 left-0 z-50 w-full text-white md:fixed`}>
       <div className="max-w-8xl relative mx-auto flex w-full items-center justify-between px-4 py-2">
-        <animated.div style={logoStyle} className="max-[850px]:max-w-[300px]">
+        <animated.div style={logoStyle} className="max-[850px]:max-w-[260px]">
           <Link href="/">
-            <Image alt="site logo" src="/logo/logo.svg" width={200} height={100} className="h-auto w-full invert-100" />
+            <Image alt="WiseXpats" src="/logo/logo-wisexpats.svg" width={370} height={124} className="h-auto w-full" />
           </Link>
         </animated.div>
 

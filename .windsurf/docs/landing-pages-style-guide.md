@@ -1,5 +1,5 @@
 ---
-description: Hola España landing page component and styling conventions
+description: WiseXpats landing page component and styling conventions
 ---
 
 # Landing Page Style & Structure Guide

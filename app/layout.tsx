@@ -4,7 +4,7 @@ import { SpeedInsights } from '@vercel/speed-insights/next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Hola España - Legal and Relocation Experts',
+  title: 'WiseXpats - Legal and Relocation Experts',
   description: 'Expert immigration services for US citizens relocating to Spain. Visa applications, real estate support, and complete relocation packages.',
   icons: {
     icon: [
