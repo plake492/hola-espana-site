@@ -174,7 +174,7 @@ const MobileNav = () => {
         {/* Top bar */}
         <div className="flex items-center justify-between px-6 py-5">
           <Link href="/" onClick={close}>
-            <Image alt="WiseXpats" src="/logo/logo-wisexpats.svg" width={370} height={124} className="h-auto w-28" />
+            <Image alt="WiseXpats" src="/logo/logo-wisexpats.svg" width={370} height={111} className="h-auto w-28" />
           </Link>
           <button onClick={close} aria-label="Close navigation" className="opacity-70 transition-opacity hover:opacity-100">
             <CloseIcon />
@@ -248,7 +248,7 @@ const StaticHeader = () => {
       <div className="max-w-8xl relative mx-auto flex w-full items-center justify-between px-4 py-2">
         <div className="max-w-[260px] min-[1175px]:max-w-none">
           <Link href="/">
-            <Image alt="WiseXpats" src="/logo/logo-wisexpats.svg" width={370} height={124} className="h-auto w-full" />
+            <Image alt="WiseXpats" src="/logo/logo-wisexpats.svg" width={370} height={111} className="h-auto w-full" />
           </Link>
         </div>
 
@@ -307,7 +307,7 @@ const AnimatedHeader = () => {
       <div className="max-w-8xl relative mx-auto flex w-full items-center justify-between px-4 py-2">
         <animated.div style={logoStyle} className="max-[850px]:max-w-[260px]">
           <Link href="/">
-            <Image alt="WiseXpats" src="/logo/logo-wisexpats.svg" width={370} height={124} className="h-auto w-full" />
+            <Image alt="WiseXpats" src="/logo/logo-wisexpats.svg" width={370} height={111} className="h-auto w-full" />
           </Link>
         </animated.div>
 
